@@ -106,14 +106,16 @@ Precio que se pago de alquiler
 </tr>
 <tr>
 </table>
+
+
 <table>
 <tr>
 <td colspan="3">
-Request
+Download JSON
 </td>
 </tr>
 <td colspan="3">
-GET /api/alquilers
+GET /api/alquilers/download/{Nom_Barri}
 </td>
 </tr>
 <tr>
@@ -127,16 +129,28 @@ Valor
 Descripcion
 </td>
 </tr>
-<tr>
-<td>
--
-</td>
-<td>
--
-</td>
-<td>
-Retorna todos los registros de la base de datos
-</td>
 </tr>
 <tr>
+<td>
+Nom_Barri
+</td>
+<td>
+String
+</td>
+<td>
+Pasamos el nombre del barrio
+</td>
+</tr>
+</tr>
+<tr>
+<td>
+barrio.json
+</td>
+<td>
+Archivo
+</td>
+<td>
+Descarga de los datos de la consulta en un archivo json
+</td>
+</tr>
 </table>
