@@ -15,7 +15,7 @@ Mediante /api/alquilers/download/nombre (donde pone nombre es el nombre del barr
 
 <table>
 <tr>
-<td>
+<td colspan="3">
 Request
 </td>
 </tr>
