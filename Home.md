@@ -19,8 +19,31 @@ Mediante /api/alquilers/download/nombre (donde pone nombre es el nombre del barr
 Request
 </td>
 </tr>
-<td>
+<td colspan="3">
 GET /api/alquilers
 </td>
 </tr>
+<tr>
+<td>
+Param
+</td>
+<td>
+Valor
+</td>
+<td>
+Descripcion
+</td>
+</tr>
+<tr>
+<td>
+-
+</td>
+<td>
+-
+</td>
+<td>
+Retorna todos los registros de la base de datos
+</td>
+</tr>
+<tr>
 </table>
