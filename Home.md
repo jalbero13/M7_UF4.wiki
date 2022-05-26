@@ -14,9 +14,13 @@ Mediante /api/alquilers/precios/nombre (donde pone nombre es el nombre del barri
 Mediante /api/alquilers/download/nombre (donde pone nombre es el nombre del barrio) nos descargamos un json con todos los datos consultados del bario.
 
 <table>
-<r>
+<tr>
 <td>
 Request
+</td>
+</tr>
+<td>
+GET /api/alquilers
 </td>
 </tr>
 </table>
