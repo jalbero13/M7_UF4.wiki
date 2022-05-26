@@ -47,3 +47,96 @@ Retorna todos los registros de la base de datos
 </tr>
 <tr>
 </table>
+
+<table>
+<tr>
+<td colspan="3">
+Response:JSON
+</td>
+</tr>
+<td colspan="3">
+GET /api/alquilers/precio/{Nom_Barri}
+</td>
+</tr>
+<tr>
+<td>
+Param
+</td>
+<td>
+Valor
+</td>
+<td>
+Descripcion
+</td>
+</tr>
+<tr>
+<td>
+Nom_Barri
+</td>
+<td>
+String
+</td>
+<td>
+Nombre del barrio consultado
+</td>
+</tr>
+<tr>
+<tr>
+<td>
+Any
+</td>
+<td>
+integer
+</td>
+<td>
+Año del registro del alquiler
+</td>
+</tr>
+<tr>
+<tr>
+<td>
+Preu
+</td>
+<td>
+float
+</td>
+<td>
+Precio que se pago de alquiler
+</td>
+</tr>
+<tr>
+</table>
+<table>
+<tr>
+<td colspan="3">
+Request
+</td>
+</tr>
+<td colspan="3">
+GET /api/alquilers
+</td>
+</tr>
+<tr>
+<td>
+Param
+</td>
+<td>
+Valor
+</td>
+<td>
+Descripcion
+</td>
+</tr>
+<tr>
+<td>
+-
+</td>
+<td>
+-
+</td>
+<td>
+Retorna todos los registros de la base de datos
+</td>
+</tr>
+<tr>
+</table>
